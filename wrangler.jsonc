@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "myat-game-hub",
+  "main": "./src/worker.js",
+  "compatibility_date": "2026-12-06",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "BOMBSQUAD",
+      "service": "bombsquad-mm-web"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "game.myatdigital.site",
+      "custom_domain": true
+    }
+  ]
+}

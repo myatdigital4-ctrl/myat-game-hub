@@ -1,0 +1,15 @@
+{
+  "name": "Myat Digital Games — မြန်မာ 3D & Arcade ဂိမ်းများ",
+  "short_name": "Myat Games",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a1228",
+  "theme_color": "#0c152e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
